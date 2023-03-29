@@ -73,4 +73,10 @@ Instructions for First Pass Review Curators
 ### Step 4: Review changes as a group and decide if submission can be approved.
 ### Step 5: Note any recurring or thorny issues that should be brought back to the SCR steering team for further discussion. 
 
-[ADD LINK TO DOC WHERE NOTES CAN BE ADDED]
+
+
+
+## Sprinty Team Links
+* [Sprinty Website](https://sprintyscommunityresources.my.site.com/s/)
+* [Submit a Resource Form](https://sprintyscommunityresources.my.site.com/s/submit-a-resource)
+* [Slack Channel](https://salesforce-external.slack.com/archives/C02P9B4KYBB)
