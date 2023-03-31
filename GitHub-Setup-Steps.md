@@ -42,6 +42,9 @@ In command, select org from list
 * Standard Value Set
 * Static Resource
 
+## Download metadata from org
+Right click on package.xml file
+SFDX: Retrieve source in Manifest from org
 
 
 
