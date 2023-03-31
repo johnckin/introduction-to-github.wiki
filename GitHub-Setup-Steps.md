@@ -23,6 +23,26 @@ Click on Text in bottom corner
 SFDX: Set a Default Org
 In command, select org from list
 
+# Sync metadata from Org and Set up Git Repository
+### Create Package.xml
+* SDFX Package.xml Generator
+* Select Metadata Types
+* Apex class
+* Apex component
+* Apex page
+* Apex Trigger
+* Custom object
+* Flow 
+* Flow category
+* FlowDefinition
+* Global value set
+* ListView
+* PermissionSet
+* Profile
+* Standard Value Set
+* Static Resource
+
+
 
 
 
